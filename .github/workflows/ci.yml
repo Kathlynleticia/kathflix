@@ -6,24 +6,24 @@ on:
     branches: [main]
   workflow_dispatch:
     inputs:
-        suite:
-          description: 'O que rodar'
-          required: true
-          type: choice
-          options:
-            - tudo
-            - smoke
-            - regressao
+      suite:
+        description: 'O que rodar'
+        required: true
+        type: choice
+        options:
+          - tudo
+          - unitarios
+          - e2e
   
-        navegador:
-          description: 'Navegador do E2E'
-          required: true
-          type: choice
-          options:
-            - todos
-            - chromium
-            - firefox
-            - webkit
+      navegador:
+        description: 'Navegador do E2E'
+        required: true
+        type: choice
+        options:
+          - todos
+          - chromium
+          - firefox
+          - webkit
 jobs:
   unit:
     name: Testes unitários
