@@ -28,7 +28,7 @@ jobs:
   unit:
     name: Testes unitários
     runs-on: [self-hosted, windows]
-    timeout-minutes: 15
+    timeout-minutes: 10
     defaults:
       run:
         working-directory: kathflix
